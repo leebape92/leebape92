@@ -1,16 +1,17 @@
-## Hi there 👋
+### 안녕하세요, 백엔드 개발자 이준호입니다.
+**목표를 정하면 망설임 없이 실행하고, 끝까지 책임감을 가지고 완수합니다.**
 
-<!--
-**leebape92/leebape92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+#### 🗣 언어를 좋아해서 개발자가 되었습니다
+일본 여행을 계기로 일본어에 빠져 공부를 시작했고, 취업비자를 받아 약 3년간 일본에서 일했습니다.
+새로운 언어로 소통하는 즐거움을 알게 되면서 자연스럽게 컴퓨터 언어에도 관심이 생겼습니다.
+사람과 대화하던 언어에서 컴퓨터와 대화하는 언어로 영역을 넓혀 개발자의 길을 걷고 있습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📚 모르는 것은 일단 부딪혀 봅니다
+기술은 빠르게 변하고, 실무에서는 늘 낯선 문제를 마주합니다.
+모르는 기술을 만나면 미루지 않고 작은 단위로 직접 구현해 보며 제 것으로 만듭니다.
+
+#### 🏃 정한 목표는 끝까지 완주합니다
+마라톤 풀코스(42.195km) 완주를 목표로 1년간 준비해, 2026년 11월 1일 마침내 결승선을 통과했습니다.
+개발에서도 같은 태도로, 한 번에 풀리지 않는 문제도 원인을 끝까지 파고들어 해결합니다.
