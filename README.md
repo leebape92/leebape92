@@ -49,7 +49,7 @@
     <td><a href="https://github.com/leebape92/spring-security"><b>spring-security</b></a></td>
     <td>인증·인가와 로그인 보호</td>
     <td>Spring Security, Thymeleaf</td>
-    <td>커스텀 <code>Provider</code>, 5회 실패 계정 잠금, 동시 세션 제어</td>
+    <td>커스텀 <code>Provider</code>, 로그인 5회 실패 계정 잠금, 동시 세션 제어</td>
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-cipher"><b>spring-cipher</b></a></td>
