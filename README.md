@@ -11,10 +11,10 @@
 
 <table>
   <tr>
-    <th width="180" align="left">프로젝트</th>
-    <th width="175" align="left">핵심 주제</th>
-    <th width="180" align="left">주요 기술</th>
-    <th width="485" align="left">구현 포인트</th>
+    <th width="155" align="left">프로젝트</th>
+    <th width="145" align="left">핵심 주제</th>
+    <th width="155" align="left">주요 기술</th>
+    <th width="385" align="left">구현 포인트</th>
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-pay"><b>spring-pay</b></a></td>
@@ -40,10 +40,10 @@
 
 <table>
   <tr>
-    <th width="180" align="left">프로젝트</th>
-    <th width="175" align="left">핵심 주제</th>
-    <th width="180" align="left">주요 기술</th>
-    <th width="485" align="left">구현 포인트</th>
+    <th width="155" align="left">프로젝트</th>
+    <th width="145" align="left">핵심 주제</th>
+    <th width="155" align="left">주요 기술</th>
+    <th width="385" align="left">구현 포인트</th>
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-security"><b>spring-security</b></a></td>
@@ -63,10 +63,10 @@
 
 <table>
   <tr>
-    <th width="180" align="left">프로젝트</th>
-    <th width="175" align="left">핵심 주제</th>
-    <th width="180" align="left">주요 기술</th>
-    <th width="485" align="left">구현 포인트</th>
+    <th width="155" align="left">프로젝트</th>
+    <th width="145" align="left">핵심 주제</th>
+    <th width="155" align="left">주요 기술</th>
+    <th width="385" align="left">구현 포인트</th>
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-batch"><b>spring-batch</b></a></td>
@@ -86,10 +86,10 @@
 
 <table>
   <tr>
-    <th width="180" align="left">프로젝트</th>
-    <th width="175" align="left">핵심 주제</th>
-    <th width="180" align="left">주요 기술</th>
-    <th width="485" align="left">구현 포인트</th>
+    <th width="155" align="left">프로젝트</th>
+    <th width="145" align="left">핵심 주제</th>
+    <th width="155" align="left">주요 기술</th>
+    <th width="385" align="left">구현 포인트</th>
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-mcp"><b>spring-mcp</b></a></td>
