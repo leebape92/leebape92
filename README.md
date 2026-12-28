@@ -9,31 +9,95 @@
 
 ### 💳 결제 · 동시성 · 트랜잭션
 
-| 프로젝트 | 핵심 주제 | 주요 기술 | 구현 포인트 |
-| :--- | :--- | :--- | :--- |
-| **[spring-pay](https://github.com/leebape92/spring-pay)** | 카드·간편결제 연동 | Spring Boot, JPA, MySQL | 비관적 락으로 중복 승인 방지, 서버 금액 계산, 단계별 결제 이력 |
-| **[spring-redis](https://github.com/leebape92/spring-redis)** | 선착순 쿠폰 동시성 제어 | Redis, Redisson, JPA | `@DistributedLock` AOP, `MultiLock`, 분산 락과 `DECR` 방식 비교 |
-| **[spring-transaction](https://github.com/leebape92/spring-transaction)** | 트랜잭션과 공통 응답 표준화 | Spring AOP, JPA, MySQL | 메서드 이름 기반 트랜잭션, 공통 예외 처리, DB 메시지 코드 관리 |
+<table>
+  <tr>
+    <th width="165" align="left">프로젝트</th>
+    <th width="175" align="left">핵심 주제</th>
+    <th width="180" align="left">주요 기술</th>
+    <th width="500" align="left">구현 포인트</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-pay"><b>spring-pay</b></a></td>
+    <td>카드·간편결제 연동</td>
+    <td>Spring Boot, JPA, MySQL</td>
+    <td>비관적 락으로 중복 승인 방지, 서버 금액 계산, 단계별 결제 이력</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-redis"><b>spring-redis</b></a></td>
+    <td>선착순 쿠폰 동시성 제어</td>
+    <td>Redis, Redisson, JPA</td>
+    <td><code>@DistributedLock</code> AOP, <code>MultiLock</code>, 분산 락과 <code>DECR</code> 방식 비교</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-transaction"><b>spring-transaction</b></a></td>
+    <td>트랜잭션과 공통 응답 표준화</td>
+    <td>Spring AOP, JPA, MySQL</td>
+    <td>메서드 이름 기반 트랜잭션, 공통 예외 처리, DB 메시지 코드 관리</td>
+  </tr>
+</table>
 
 ### 🔐 보안
 
-| 프로젝트 | 핵심 주제 | 주요 기술 | 구현 포인트 |
-| :--- | :--- | :--- | :--- |
-| **[spring-security](https://github.com/leebape92/spring-security)** | 인증·인가와 로그인 보호 | Spring Security, Thymeleaf | 커스텀 `AuthenticationProvider`, 5회 실패 시 계정 잠금, 동시 세션 제어 |
-| **[spring-cipher](https://github.com/leebape92/spring-cipher)** | 설정·업무 데이터 암호화 | Jasypt, AES-256-GCM | `EnvironmentPostProcessor`로 기동 시점에 DB 비밀번호 복호화 |
+<table>
+  <tr>
+    <th width="165" align="left">프로젝트</th>
+    <th width="175" align="left">핵심 주제</th>
+    <th width="180" align="left">주요 기술</th>
+    <th width="500" align="left">구현 포인트</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-security"><b>spring-security</b></a></td>
+    <td>인증·인가와 로그인 보호</td>
+    <td>Spring Security, Thymeleaf</td>
+    <td>커스텀 <code>AuthenticationProvider</code>, 5회 실패 계정 잠금, 동시 세션 제어</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-cipher"><b>spring-cipher</b></a></td>
+    <td>설정·업무 데이터 암호화</td>
+    <td>Jasypt, AES-256-GCM</td>
+    <td><code>EnvironmentPostProcessor</code>로 기동 시점에 DB 비밀번호 복호화</td>
+  </tr>
+</table>
 
 ### ⚙️ 배치 · 배포 자동화
 
-| 프로젝트 | 핵심 주제 | 주요 기술 | 구현 포인트 |
-| :--- | :--- | :--- | :--- |
-| **[spring-batch](https://github.com/leebape92/spring-batch)** | 배치 처리 방식 비교 | Spring Batch, MySQL | DB·CSV 대상 Tasklet / Chunk 구현, 결과 파일 분할, Job별 테스트 |
-| **[spring-jenkins](https://github.com/leebape92/spring-jenkins)** | CI/CD 자동화 | Jenkins, Docker | 빌드 → 테스트 → 배포 → 상태 확인, 실패 시 이전 이미지로 롤백 |
+<table>
+  <tr>
+    <th width="165" align="left">프로젝트</th>
+    <th width="175" align="left">핵심 주제</th>
+    <th width="180" align="left">주요 기술</th>
+    <th width="500" align="left">구현 포인트</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-batch"><b>spring-batch</b></a></td>
+    <td>배치 처리 방식 비교</td>
+    <td>Spring Batch, MySQL</td>
+    <td>DB·CSV 대상 Tasklet / Chunk 구현, 결과 파일 분할, Job별 테스트</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-jenkins"><b>spring-jenkins</b></a></td>
+    <td>CI/CD 자동화</td>
+    <td>Jenkins, Docker</td>
+    <td>빌드 → 테스트 → 배포 → 상태 확인, 실패 시 이전 이미지로 롤백</td>
+  </tr>
+</table>
 
 ### 🤖 AI 연동
 
-| 프로젝트 | 핵심 주제 | 주요 기술 | 구현 포인트 |
-| :--- | :--- | :--- | :--- |
-| **[spring-mcp](https://github.com/leebape92/spring-mcp)** | LLM용 MCP 서버 | Spring AI, Ollama, JPA | 외부 날씨 API와 상품 DB 조회·등록을 LLM Tool로 제공 |
+<table>
+  <tr>
+    <th width="165" align="left">프로젝트</th>
+    <th width="175" align="left">핵심 주제</th>
+    <th width="180" align="left">주요 기술</th>
+    <th width="500" align="left">구현 포인트</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/leebape92/spring-mcp"><b>spring-mcp</b></a></td>
+    <td>LLM용 MCP 서버</td>
+    <td>Spring AI, Ollama, JPA</td>
+    <td>외부 날씨 API와 상품 DB 조회·등록을 LLM Tool로 제공</td>
+  </tr>
+</table>
 
 ---
 
