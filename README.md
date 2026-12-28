@@ -131,4 +131,4 @@
 ## Note on Security & Contact
 
 - 공개된 저장소는 로컬 학습 및 아키텍처 검증을 목적으로 재구성한 독립 프로젝트이며, 실제 운영 정보나 기업의 업무 데이터는 포함되어 있지 않습니다.
-- **GitHub:** https://github.com/leebape92 | **Email:** leebape92@gmail.com
+- **Email:** leebape92@gmail.com
