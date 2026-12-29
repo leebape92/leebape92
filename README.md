@@ -76,9 +76,9 @@
   </tr>
   <tr>
     <td><a href="https://github.com/leebape92/spring-jenkins"><b>spring-jenkins</b></a></td>
-    <td>CI/CD 자동화</td>
-    <td>Jenkins, Docker</td>
-    <td>빌드 → 테스트 → 배포 → 상태 확인, 실패 시 이전 이미지로 롤백</td>
+    <td>CI/CD 자동화와 무중단 배포</td>
+    <td>Jenkins, Docker, Nginx</td>
+    <td>커밋 감지 시 자동 빌드·테스트, Nginx 블루-그린 무중단 배포, 상태 확인 실패 시 기존 버전 유지, 빌드 실패·복구 메일 알림</td>
   </tr>
 </table>
 
